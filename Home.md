@@ -12,7 +12,7 @@ For example, I have installed some windows vst's in a folder named vst (Image 5)
 
 Hit the linvstconvert Convert Start button and the folder containing the windows vst dll files will then have files added that have a .so extension and it will look like this (Image 6).
 
-The DAW's scan search then gets that folder (vst folder) added to it and then the vst's should be available for use in the DAW.
+The DAW's plugin scan search paths get that folder path (vst folder) added and then the vst's should be available for use in the DAW.
 
 
 Image 1
