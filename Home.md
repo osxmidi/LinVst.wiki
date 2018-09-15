@@ -8,11 +8,12 @@ The convert folder contains linvstconvert (Image 3).
 
 Start linvstconvert and choose the linvst.so file from the embedded-version folder and choose the folder that contains the windows vst dll files (Image 4).
 
-I have installed some windows vst's in a folder named vst (Image 5).
+For example, I have installed some windows vst's in a folder named vst (Image 5).
 
 Hit the linvstconvert Convert Start button and the folder containing the windows vst dll files will then have files added that have a .so extension and it will look like this (Image 6).
 
 Then the DAW's scan search gets that folder (vst folder) added to it and then the vst's should be available in the DAW.
+
 
 Image 1
 
