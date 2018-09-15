@@ -15,19 +15,25 @@ Hit the linvstconvert Convert Start button and the folder containing the windows
 Then the DAW's scan search gets that folder (vst folder) added to it and then the vst's should be available in the DAW.
 
 Image 1
+
 ![image1](https://drive.google.com/uc?export=download&id=1qwYDMYPzq6jXnPzxP5nFnKR1MG-XONDX)
 
 Image 2
+
 ![image2](https://drive.google.com/uc?export=download&id=1QvZdeOYjItSVXoXR6oYn2xiYIO9HSQ1H)
 
 Image 3
+
 ![image3](https://drive.google.com/uc?export=download&id=1pStSz_B6Kx7ZjxDO970T5BpnIfMA_-ip)
 
 Image 4
+
 ![image4](https://drive.google.com/uc?export=download&id=1rmyz10foeVkk-HYiKHqEGYLXS3UhVf3E)
 
 Image 5
+
 ![image5](https://drive.google.com/uc?export=download&id=19bhGItFFSoNJTEMZa3dwnhq02gj0GhG5)
 
 Image 6
+
 ![image6](https://drive.google.com/uc?export=download&id=1oo81urAs21hso_cxgaU_xDLXeBjUGKyp)
