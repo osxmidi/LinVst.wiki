@@ -14,6 +14,8 @@ Hit the linvstconvert Convert Start button and the folder containing the windows
 
 The DAW's plugin scan search paths get that folder path (vst folder) added and then the vst's should be available for use in the DAW.
 
+
+
 Image 1
 
 [[https://github.com/osxmidi/LinVst/blob/master/Images/vst1.png|alt=Image 1]]
