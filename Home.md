@@ -17,24 +17,5 @@ The DAW's plugin scan search paths get that folder path (vst folder) added and t
 
 Image 1
 
-![](https://drive.google.com/file/d/1qwYDMYPzq6jXnPzxP5nFnKR1MG-XONDX)
+![](https://drive.google.com/file/d/1qwYDMYPzq6jXnPzxP5nFnKR1MG-XONDX/view?usp=sharing)
 
-Image 2
-
-![image2](https://drive.google.com/uc?export=download&id=1QvZdeOYjItSVXoXR6oYn2xiYIO9HSQ1H)
-
-Image 3
-
-![image3](https://drive.google.com/uc?export=download&id=1pStSz_B6Kx7ZjxDO970T5BpnIfMA_-ip)
-
-Image 4
-
-![image4](https://drive.google.com/uc?export=download&id=1rmyz10foeVkk-HYiKHqEGYLXS3UhVf3E)
-
-Image 5
-
-![image5](https://drive.google.com/uc?export=download&id=19bhGItFFSoNJTEMZa3dwnhq02gj0GhG5)
-
-Image 6
-
-![image6](https://drive.google.com/uc?export=download&id=1oo81urAs21hso_cxgaU_xDLXeBjUGKyp)
