@@ -18,4 +18,22 @@ Image 1
 
 [[https://github.com/osxmidi/LinVst/blob/master/Images/vst1.png|alt=Image 1]]
 
+Image 2
 
+[[https://github.com/osxmidi/LinVst/blob/master/Images/vst2.png|alt=Image 2]]
+
+Image 3
+
+[[https://github.com/osxmidi/LinVst/blob/master/Images/vst3.png|alt=Image 3]]
+
+Image 4
+
+[[https://github.com/osxmidi/LinVst/blob/master/Images/vst4.png|alt=Image 4]]
+
+Image 5
+
+[[https://github.com/osxmidi/LinVst/blob/master/Images/vst5.png|alt=Image 5]]
+
+Image 6
+
+[[https://github.com/osxmidi/LinVst/blob/master/Images/vst6.png|alt=Image 6]]
